@@ -10,4 +10,4 @@ jupyter_sphinx
 plotly
 numpy
 xarray
-docutils==0.16  # temporary pin (0.17 broke captions)
+docutils==0.23.1  # temporary pin (0.17 broke captions)
